@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./EEG%20Motor%20Imagery%20Research%20Banner.png" alt="EEG Motor Imagery Research Banner" width="100%">
+</p>
+
 # EEG Motor Imagery Classification Using MNE-Python
 
 ### A Machine Learning Approach to Decoding Brain Activity from EEG Signals
