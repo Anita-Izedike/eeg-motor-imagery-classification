@@ -139,7 +139,3 @@ By comparing classical machine learning models with a deep learning approach und
 ## Research Scope
 
 Computational Neuroscience | EEG Signal Processing | Machine Learning | Brain-Computer Interfaces
-
----
-
-**Research project developed for computational neuroscience portfolio development.**
